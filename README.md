@@ -8,6 +8,14 @@ The project combines a React-based accessible interface with Capacitor Android i
 
 ---
 
+## 🚀 Live Demo
+
+**Try SightSync:** https://sightsync-app.vercel.app/
+
+Experience the deployed SightSync application directly in your browser.
+
+---
+
 ## Overview
 
 SightSync follows the concept:
