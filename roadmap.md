@@ -1,0 +1,3 @@
+- [x] Build SightSync mobile-first interactive prototype
+- [x] Add local memory/history and simulated assist flows
+- [x] Verify the live preview and responsive behavior
