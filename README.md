@@ -1334,7 +1334,7 @@ This demonstrates the complete SightSync product concept in a single flow.
 
 GitHub:
 
-https://github.com/sheema-sulthana/Sightsync
+https://github.com/sheema-sulthana/sightsync-app
 
 ---
 
